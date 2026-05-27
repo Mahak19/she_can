@@ -1,0 +1,17 @@
+1. Change the URI in MONGO_URI to th URL needed
+2. move to folder the folder using cd she-can-foundation/server && npm run dev
+3. use another terminal and move to folder using cd she-can-foundation/client && npm run dev
+
+On frontend :
+click Signup >> fill credentials >> Signup
+
+To change the role from user to admin :
+Start MONGODB Compass, after establishing connection and adding the connection
+>> she-can-foundation >> users >> Documents >> Find your key >> {} >> edit document >> (change "role": "user" to "role": "admin") >> Replace
+
+On frontend :
+click Login >> fill credentials >> Login
+For admin, where admin can see, logout or take action as needed
+
+For simply filling the form: 
+Homepage >> Home >> Fill Credentials >> Submit
